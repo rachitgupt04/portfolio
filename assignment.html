@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment | Rachit Gupta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <div class="site-shell">
+      <header class="top-nav">
+        <a href="index.html#home" class="brand">rachit.dev</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html#about">About</a>
+          <a href="index.html#skills">Skills</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="assignment.html">Assignment</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+        <button class="motion-toggle" id="motionToggle" type="button">
+          Motion: On
+        </button>
+      </header>
+
+      <main>
+        <section class="section assignment-page fade-in">
+          <p class="section-kicker">// assignment</p>
+          <h1>Assignment Submission</h1>
+          <p class="section-subtitle">
+            This page contains my self-introduction video and assignment PDF.
+            Replace the placeholder files with your actual assets.
+          </p>
+
+          <div class="assignment-grid">
+            <article class="assignment-card">
+              <h2>Self Introduction Video</h2>
+              <video
+                controls
+                class="assignment-video"
+                preload="metadata"
+                poster="assets/self-intro-poster.jpg"
+              >
+                <source src="rachit.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+              <p class="muted">
+                Add your video file at
+                <code>assets/self-introduction.mp4</code>
+                and poster image at <code>assets/self-intro-poster.jpg</code>
+              </p>
+            </article>
+
+            <article class="assignment-card">
+              <h2>Assignment PDF</h2>
+              <iframe
+                src="pese_essay.pdf"
+                title="Assignment PDF"
+                class="assignment-pdf"
+              ></iframe>
+              <div class="assignment-actions">
+                <a
+                  class="btn btn-primary"
+                  href="pese_essay.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Open PDF in New Tab</a
+                >
+                <a class="btn btn-ghost" href="pese_essay.pdf" download
+                  >Download PDF</a
+                >
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>&copy; 2026 Rachit Gupta. All rights reserved.</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
