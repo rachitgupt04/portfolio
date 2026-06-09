@@ -27,6 +27,23 @@ body {
   overflow-x: hidden;
 }
 
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 200;
+  padding: 0.6rem 1rem;
+  background: var(--accent);
+  color: #08110f;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
 .tech-background {
   position: absolute;
   inset: 0;
@@ -254,6 +271,41 @@ body {
   margin: 0.55rem 0 0;
   color: var(--accent-2);
   font-weight: 600;
+  font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+  line-height: 1.5;
+}
+
+.focus-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.focus-pill {
+  border-radius: 999px;
+  padding: 0.28rem 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid var(--line);
+}
+
+.pill-ml {
+  color: #9ef5c8;
+  border-color: rgba(102, 243, 168, 0.35);
+  background: rgba(102, 243, 168, 0.08);
+}
+
+.pill-python {
+  color: #ffd98a;
+  border-color: rgba(255, 200, 100, 0.35);
+  background: rgba(255, 200, 100, 0.08);
+}
+
+.pill-fe {
+  color: #9fd4ff;
+  border-color: rgba(94, 199, 255, 0.35);
+  background: rgba(94, 199, 255, 0.08);
 }
 
 .hero-tagline {
@@ -396,6 +448,10 @@ body {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.skill-columns-four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .education-grid,
 .cert-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -435,17 +491,62 @@ body {
 
 .project-card h3,
 .education-card h3,
-.cert-card h3 {
+.cert-card h3,
+.github-card h3 {
   margin: 0;
 }
 
-.project-card p {
-  margin: 0.7rem 0;
+.project-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.65rem;
+}
+
+.project-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+}
+
+.badge-ml {
+  color: #9ef5c8;
+  background: rgba(102, 243, 168, 0.12);
+}
+
+.badge-python {
+  color: #ffd98a;
+  background: rgba(255, 200, 100, 0.12);
+}
+
+.badge-fe {
+  color: #9fd4ff;
+  background: rgba(94, 199, 255, 0.12);
+}
+
+.project-summary {
+  margin: 0.55rem 0 0;
   color: #d3def0;
+  line-height: 1.65;
 }
 
-.project-card ul {
-  margin: 0;
+.project-features {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+  color: #c5d4ea;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.project-features li {
+  margin-bottom: 0.35rem;
+}
+
+.project-tags {
+  margin: 0.85rem 0 0;
   padding: 0;
   list-style: none;
   display: flex;
@@ -453,7 +554,7 @@ body {
   flex-wrap: wrap;
 }
 
-.project-card li {
+.project-tags li {
   border: 1px solid #33415f;
   border-radius: 999px;
   color: #b7c2d8;
@@ -475,6 +576,85 @@ body {
 
 .project-links a:hover {
   color: var(--accent);
+}
+
+.link-muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.inline-link {
+  color: var(--accent-2);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.inline-link:hover {
+  color: var(--accent);
+}
+
+.github-grid {
+  margin-top: 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.github-card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1rem;
+  background: var(--panel-soft);
+  transition: transform 220ms ease, border-color 220ms ease;
+}
+
+.github-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(94, 199, 255, 0.45);
+}
+
+.github-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.55rem;
+}
+
+.github-lang {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.github-card p {
+  margin: 0 0 0.75rem;
+  color: #c8d6ec;
+  line-height: 1.6;
+  font-size: 0.94rem;
+}
+
+.github-card a {
+  color: var(--accent-2);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.github-card a:hover {
+  color: var(--accent);
+}
+
+.github-pin-note {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.github-pin-note strong {
+  color: #c5d4ea;
 }
 
 .skill-group h3 {
@@ -509,9 +689,52 @@ body {
   color: #d2ddef;
 }
 
+.timeline-org {
+  color: var(--accent-2) !important;
+  font-weight: 500;
+}
+
+.timeline-list {
+  margin: 0.65rem 0 0;
+  padding-left: 1.1rem;
+  color: #c5d4ea;
+  line-height: 1.65;
+}
+
+.timeline-list li {
+  margin-bottom: 0.4rem;
+}
+
+.cert-btn {
+  display: inline-flex;
+  margin-top: 0.85rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 8px;
+  background: linear-gradient(130deg, var(--accent), #90ffc5);
+  color: #08110f;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+  border: none;
+  cursor: pointer;
+}
+
+.cert-btn:hover {
+  filter: brightness(1.08);
+}
+
 .contact-email {
   font-size: clamp(1.2rem, 2.6vw, 2rem);
   margin: 0.9rem 0 0;
+}
+
+.contact-email a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.contact-email a:hover {
+  color: var(--accent);
 }
 
 .contact-links {
@@ -600,6 +823,23 @@ body {
   margin: 0.8rem 0;
 }
 
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  margin: 0.8rem 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #33415f;
+}
+
+.video-container iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
 .assignment-video {
   max-height: 420px;
 }
@@ -619,6 +859,19 @@ body {
   border-top: 1px solid var(--line);
   padding: 2rem 0 2.8rem;
   color: var(--muted);
+}
+
+.footer-links {
+  margin: 0.5rem 0 0;
+}
+
+.footer-links a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--text);
 }
 
 .fade-in {
@@ -690,11 +943,16 @@ body.reduced-motion .tech-particles {
     grid-template-columns: 1fr 1fr;
   }
 
-  .skill-columns {
+  .skill-columns,
+  .skill-columns-four {
     grid-template-columns: 1fr 1fr;
   }
 
   .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .github-grid {
     grid-template-columns: 1fr 1fr;
   }
 }
@@ -736,10 +994,12 @@ body.reduced-motion .tech-particles {
 @media (max-width: 680px) {
   .project-grid,
   .skill-columns,
+  .skill-columns-four,
   .education-grid,
   .cert-grid,
   .stats-grid,
-  .assignment-grid {
+  .assignment-grid,
+  .github-grid {
     grid-template-columns: 1fr;
   }
 

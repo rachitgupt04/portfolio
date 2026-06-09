@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Assignment | Rachit Gupta</title>
+    <meta name="description" content="Assignment submission — self introduction video and essay by Rachit Gupta." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,57 +14,52 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="ambient-glow glow-1"></div>
-    <div class="ambient-glow glow-2"></div>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow glow-2" aria-hidden="true"></div>
 
     <div class="site-shell">
       <header class="top-nav">
         <a href="index.html#home" class="brand">rachit.dev</a>
-        <button class="menu-toggle" aria-label="Toggle navigation">
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
           <span></span>
           <span></span>
         </button>
-        <nav class="nav-links">
+        <nav class="nav-links" aria-label="Primary">
           <a href="index.html#about">About</a>
           <a href="index.html#skills">Skills</a>
           <a href="index.html#projects">Projects</a>
+          <a href="index.html#github">GitHub</a>
           <a href="assignment.html">Assignment</a>
           <a href="index.html#contact">Contact</a>
         </nav>
-        <button class="motion-toggle" id="motionToggle" type="button">
+        <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="true">
           Motion: On
         </button>
       </header>
 
-      <main>
-        <section class="section assignment-page fade-in">
+      <main id="main-content">
+        <section class="section assignment-page fade-in is-visible">
           <p class="section-kicker">// assignment</p>
           <h1>Assignment Submission</h1>
           <p class="section-subtitle">
-            This page contains my self-introduction video and assignment PDF.
-            Replace the placeholder files with your actual assets.
+            Self-introduction video and written assignment submission.
           </p>
 
           <div class="assignment-grid">
             <article class="assignment-card">
-  <h2>Self Introduction Video</h2>
-
-  <div class="video-container">
-    <iframe 
-      src="https://www.youtube.com/embed/zmWh-EyON4w"
-      title="Self Introduction Video"
-      frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="muted">
-    Watch my self introduction video.
-  </p>
-</article>
-            
-                
+              <h2>Self Introduction Video</h2>
+              <div class="video-container">
+                <iframe
+                  src="https://www.youtube.com/embed/zmWh-EyON4w"
+                  title="Self Introduction Video"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <p class="muted">Watch my self-introduction video.</p>
+            </article>
 
             <article class="assignment-card">
               <h2>Assignment PDF</h2>
@@ -80,9 +76,7 @@
                   rel="noopener noreferrer"
                   >Open PDF in New Tab</a
                 >
-                <a class="btn btn-ghost" href="pese_essay.pdf" download
-                  >Download PDF</a
-                >
+                <a class="btn btn-ghost" href="pese_essay.pdf" download>Download PDF</a>
               </div>
             </article>
           </div>
@@ -90,7 +84,10 @@
       </main>
 
       <footer class="footer">
-        <p>&copy; 2026 Rachit Gupta. All rights reserved.</p>
+        <p>&copy; 2026 Rachit Gupta. Built with HTML, CSS &amp; JavaScript.</p>
+        <p class="footer-links">
+          <a href="index.html">← Back to Portfolio</a>
+        </p>
       </footer>
     </div>
     <script src="script.js"></script>

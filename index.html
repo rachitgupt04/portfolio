@@ -3,7 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rachit Gupta | AI/ML Developer Portfolio</title>
+    <title>Rachit Gupta | AI/ML Engineer · Python · Frontend Developer</title>
+    <meta
+      name="description"
+      content="Rachit Gupta — Computer Science (AI/ML) undergraduate building intelligent applications with Python, machine learning, NLP, and React. Open to AI/ML, Python, and frontend internships."
+    />
+    <meta
+      name="keywords"
+      content="Rachit Gupta, AI ML Engineer, Python Developer, Frontend Developer, React.js, NLP, Streamlit, portfolio, Graphic Era Hill University"
+    />
+    <meta name="author" content="Rachit Gupta" />
+    <link rel="canonical" href="https://rachitgupt04.github.io/portfolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Rachit Gupta | AI/ML · Python · Frontend Developer" />
+    <meta
+      property="og:description"
+      content="CS undergraduate specializing in AI/ML. Projects in NLP resume screening, system telemetry dashboards, and compiler visualization."
+    />
+    <meta property="og:url" content="https://rachitgupt04.github.io/portfolio/" />
+    <meta property="og:image" content="https://rachitgupt04.github.io/portfolio/rachit.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rachit Gupta | AI/ML · Python · Frontend Developer" />
+    <meta
+      name="twitter:description"
+      content="Building practical AI-powered software with Python, machine learning, and modern web interfaces."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -11,34 +35,48 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Rachit Gupta",
+        "url": "https://rachitgupt04.github.io/portfolio/",
+        "email": "rachitgupt04@gmail.com",
+        "jobTitle": "Computer Science Undergraduate",
+        "sameAs": [
+          "https://github.com/rachitgupt04",
+          "https://linkedin.com/in/rachit-gupta-15313a315"
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div class="ambient-glow glow-1"></div>
-    <div class="ambient-glow glow-2"></div>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow glow-2" aria-hidden="true"></div>
 
     <div class="site-shell">
       <header class="top-nav">
         <a href="#home" class="brand">rachit.dev</a>
-        <button class="menu-toggle" aria-label="Toggle navigation">
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
           <span></span>
           <span></span>
         </button>
-        <nav class="nav-links">
+        <nav class="nav-links" aria-label="Primary">
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
-          <a href="assignment.html">Assignment</a>
+          <a href="#github">GitHub</a>
           <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="#achievements">Achievements</a>
+          <a href="#achievements">Certifications</a>
           <a href="#contact">Contact</a>
         </nav>
-        <button class="motion-toggle" id="motionToggle" type="button">
+        <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="true">
           Motion: On
         </button>
       </header>
 
-      <main>
+      <main id="main-content">
         <section id="home" class="hero">
           <div class="tech-background hero-tech" aria-hidden="true">
             <div class="tech-grid"></div>
@@ -63,16 +101,30 @@
           </div>
 
           <article class="hero-copy">
-            <p class="availability">Open to internships and collaborations</p>
+            <p class="availability">Open to AI/ML, Python &amp; Frontend internships</p>
             <h1>Rachit Gupta</h1>
-            <p class="hero-handle">Computer Science (AI/ML) Undergraduate</p>
+            <p class="hero-handle">AI/ML Engineer · Python Developer · Frontend Developer</p>
+            <div class="focus-pills" aria-label="Core focus areas">
+              <span class="focus-pill pill-ml">AI / ML</span>
+              <span class="focus-pill pill-python">Python</span>
+              <span class="focus-pill pill-fe">Frontend</span>
+            </div>
             <p class="hero-tagline">
-              Building practical AI-powered software with machine learning, NLP,
-              and full-stack development to solve real-world problems.
+              Computer Science undergraduate specializing in Artificial Intelligence
+              and Machine Learning. I build end-to-end applications — from NLP pipelines
+              and predictive models in Python to polished React interfaces that make
+              complex systems easy to use.
             </p>
             <div class="hero-actions">
-              <a href="#projects" class="btn btn-primary">Explore Projects</a>
-              <a href="#contact" class="btn btn-ghost">Contact Me</a>
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a
+                href="https://github.com/rachitgupt04"
+                class="btn btn-ghost"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub Profile</a
+              >
+              <a href="#contact" class="btn btn-ghost">Get in Touch</a>
             </div>
           </article>
 
@@ -83,42 +135,47 @@
                 alt="Professional portrait of Rachit Gupta"
                 class="profile-photo"
                 id="profilePhoto"
+                width="110"
+                height="110"
+                loading="eager"
               />
               <div class="profile-fallback" id="profileFallback" aria-hidden="true">
                 RG
               </div>
             </div>
-            <div class="terminal-card">
+            <div class="terminal-card" aria-label="Quick profile summary">
               <p>$ whoami</p>
               <p>&gt; rachit_gupta</p>
-              <p>$ cat focus.txt</p>
-              <p>&gt; ai_ml, nlp, full_stack</p>
-              <p>$ echo $GOAL</p>
-              <p>&gt; ship useful intelligent software</p>
+              <p>$ cat stack.txt</p>
+              <p>&gt; python, react, scikit-learn, nlp</p>
+              <p>$ echo $STATUS</p>
+              <p>&gt; open_to_internships_2026</p>
             </div>
           </aside>
         </section>
 
         <section id="about" class="section fade-in">
           <p class="section-kicker">// about</p>
-          <h2>Driven by AI, Grounded in Product Thinking</h2>
+          <h2>Building Intelligent Software Across the Full Stack</h2>
           <p class="about-text">
-            I am a B.Tech Computer Science student specializing in Artificial
-            Intelligence and Machine Learning at Graphic Era Hill University. I
-            enjoy building intelligent applications where data, models, and user
-            experience come together to create measurable impact.
+            I am a B.Tech Computer Science student at Graphic Era Hill University,
+            specializing in Artificial Intelligence and Machine Learning. My work sits
+            at the intersection of data, models, and interfaces — I enjoy taking a
+            problem from raw data or system logic all the way to a product someone
+            can actually use.
           </p>
           <p class="about-text">
-            My current focus is on machine learning systems, NLP workflows, and
-            developer-friendly interfaces. I am actively looking for internship
-            opportunities where I can contribute to production-grade AI and
-            software engineering projects.
+            Whether I am preprocessing datasets for a predictive model, engineering an
+            NLP pipeline for resume screening, or shipping a React dashboard with
+            real-time charts, I focus on clarity, maintainability, and measurable
+            outcomes. I am actively seeking internship roles in AI/ML engineering,
+            Python development, and frontend engineering.
           </p>
           <div class="stats-grid">
-            <article><h3>3+</h3><p>Public GitHub Repositories</p></article>
-            <article><h3>94%</h3><p>Resume Model Accuracy</p></article>
+            <article><h3>5</h3><p>Public GitHub Repositories</p></article>
+            <article><h3>2</h3><p>Live Deployed Demos</p></article>
             <article><h3>2027</h3><p>Expected Graduation</p></article>
-            <article><h3>AI/ML</h3><p>Specialization Track</p></article>
+            <article><h3>2</h3><p>Industry Certifications</p></article>
           </div>
         </section>
 
@@ -126,47 +183,41 @@
           <p class="section-kicker">// skills</p>
           <h2>Technical Skillset</h2>
           <p class="section-subtitle">
-            A strong foundation across programming, AI/ML, backend development,
-            databases, and modern developer tooling.
+            Organized by the three areas I am targeting — AI/ML engineering, Python
+            development, and frontend development — with shared tooling across all of them.
           </p>
-          <div class="skill-columns">
+          <div class="skill-columns skill-columns-four">
             <article class="skill-group">
-              <h3>Programming</h3>
-              <p>Python</p>
-              <p>C++</p>
-              <p>C</p>
-              <p>JavaScript</p>
+              <h3>AI &amp; Machine Learning</h3>
+              <p>Machine Learning &amp; Deep Learning</p>
+              <p>NLP &amp; TF-IDF Feature Extraction</p>
+              <p>Scikit-learn &amp; TensorFlow</p>
+              <p>Data Preprocessing &amp; Feature Engineering</p>
+              <p>Prompt Engineering</p>
             </article>
             <article class="skill-group">
-              <h3>AI / ML</h3>
-              <p>Machine Learning</p>
-              <p>Deep Learning</p>
-              <p>NLP</p>
-              <p>LLMs</p>
-            </article>
-            <article class="skill-group">
-              <h3>Web / Backend</h3>
-              <p>HTML, CSS</p>
-              <p>Flask</p>
-              <p>Node.js</p>
-              <p>Express</p>
-            </article>
-            <article class="skill-group">
-              <h3>Database</h3>
-              <p>PostgreSQL</p>
-              <p>SQL</p>
-            </article>
-            <article class="skill-group">
-              <h3>Tools</h3>
-              <p>Git, GitHub</p>
+              <h3>Python Development</h3>
+              <p>Python (primary)</p>
+              <p>Pandas, NumPy, NLTK</p>
+              <p>Streamlit Applications</p>
+              <p>Static Code Analysis</p>
               <p>Jupyter Notebook</p>
-              <p>VS Code</p>
             </article>
             <article class="skill-group">
-              <h3>Soft Skills</h3>
-              <p>Leadership</p>
-              <p>Team Player</p>
-              <p>Adaptability</p>
+              <h3>Frontend Development</h3>
+              <p>React.js &amp; JavaScript</p>
+              <p>HTML5, CSS3, Tailwind CSS</p>
+              <p>Responsive UI &amp; Component Design</p>
+              <p>Monaco Editor Integration</p>
+              <p>Recharts &amp; Data Visualization</p>
+            </article>
+            <article class="skill-group">
+              <h3>Tools &amp; Technologies</h3>
+              <p>Git &amp; GitHub</p>
+              <p>Node.js &amp; Express.js</p>
+              <p>Vite &amp; npm</p>
+              <p>Vercel &amp; Streamlit Cloud</p>
+              <p>VS Code</p>
             </article>
           </div>
         </section>
@@ -175,22 +226,30 @@
           <p class="section-kicker">// projects</p>
           <h2>Featured Projects</h2>
           <p class="section-subtitle">
-            AI/ML and full-stack projects extracted from your resume and GitHub
-            profile, rewritten for stronger portfolio impact.
+            Selected work that demonstrates AI/ML depth, Python engineering, and
+            frontend craft — ordered by hiring impact across all three target roles.
           </p>
           <div class="project-grid">
             <article class="project-card">
+              <div class="project-badges">
+                <span class="project-badge badge-ml">AI / ML</span>
+                <span class="project-badge badge-python">Python</span>
+              </div>
               <h3>Smart HR Assistance System</h3>
-              <p>
-                Built an intelligent recruitment assistant to automate resume
-                screening and candidate shortlisting. The NLP-driven pipeline
-                classifies resumes, predicts job fit, and streamlines hiring
-                workflows with a user-friendly Streamlit interface.
+              <p class="project-summary">
+                NLP-powered recruitment platform that automates resume screening,
+                extracts skills via TF-IDF, and ranks candidates against job requirements.
               </p>
-              <ul>
+              <ul class="project-features">
+                <li>Built end-to-end NLP pipeline for resume parsing and classification</li>
+                <li>Implemented candidate ranking based on skill relevance and job fit</li>
+                <li>Delivered an interactive Streamlit interface for recruiters</li>
+              </ul>
+              <ul class="project-tags">
                 <li>Python</li>
                 <li>Scikit-learn</li>
                 <li>NLP</li>
+                <li>TF-IDF</li>
                 <li>Streamlit</li>
               </ul>
               <div class="project-links">
@@ -200,58 +259,164 @@
                   rel="noopener noreferrer"
                   >GitHub</a
                 >
-                <a href="#" title="Add your Streamlit demo URL">Live Demo</a>
+                <span class="link-muted" title="Deploy to Streamlit Cloud to add live demo"
+                  >Demo — coming soon</span
+                >
               </div>
             </article>
 
             <article class="project-card">
-              <h3>FitStudent AI</h3>
-              <p>
-                A full-stack fitness platform for students that supports healthy
-                habit building alongside academics. Focuses on practical UX,
-                feature scalability, and personalized guidance for student
-                wellness.
+              <div class="project-badges">
+                <span class="project-badge badge-fe">Frontend</span>
+                <span class="project-badge badge-python">Full-Stack</span>
+              </div>
+              <h3>SmartOS Operational Terminal</h3>
+              <p class="project-summary">
+                Real-time system telemetry dashboard with live CPU, memory, and battery
+                metrics — a command-driven OS simulator with interactive performance charts.
               </p>
-              <ul>
-                <li>TypeScript</li>
-                <li>Full-stack</li>
-                <li>Product Design</li>
+              <ul class="project-features">
+                <li>Built React dashboard with Recharts for live performance visualization</li>
+                <li>Developed Node.js/Express backend for API communication and data processing</li>
+                <li>Designed reusable, responsive UI components with Tailwind CSS</li>
+              </ul>
+              <ul class="project-tags">
+                <li>React.js</li>
+                <li>Tailwind CSS</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>Recharts</li>
               </ul>
               <div class="project-links">
                 <a
-                  href="https://github.com/rachitgupt04/Fit-Student-Ai"
+                  href="https://github.com/rachitgupt04/smart-os-simulator"
                   target="_blank"
                   rel="noopener noreferrer"
                   >GitHub</a
                 >
-                <a href="#" title="Add your deployed project URL">Live Demo</a>
+                <a
+                  href="https://smart-os-simulator.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
               </div>
             </article>
 
             <article class="project-card">
-              <h3>Project 3.0</h3>
-              <p>
-                A JavaScript-based development project demonstrating practical
-                frontend implementation and iterative feature development.
-                Replace this description with your exact project objective and
-                outcomes for higher recruiter clarity.
+              <div class="project-badges">
+                <span class="project-badge badge-fe">Frontend</span>
+                <span class="project-badge badge-python">Systems</span>
+              </div>
+              <h3>Auto-Vectorization Compiler Sandbox</h3>
+              <p class="project-summary">
+                Interactive compiler analysis tool that detects loop dependencies,
+                identifies vectorization opportunities, and visualizes optimization workflows.
               </p>
-              <ul>
-                <li>JavaScript</li>
-                <li>Frontend</li>
-                <li>UI Components</li>
+              <ul class="project-features">
+                <li>Integrated Monaco Editor for real-time code editing and feedback</li>
+                <li>Implemented GCD testing and data hazard detection for dependency analysis</li>
+                <li>Built visualization modules for compiler optimization reports</li>
+              </ul>
+              <ul class="project-tags">
+                <li>React.js</li>
+                <li>Monaco Editor</li>
+                <li>Python</li>
+                <li>C++</li>
+                <li>Tailwind CSS</li>
               </ul>
               <div class="project-links">
                 <a
-                  href="https://github.com/rachitgupt04/project3.0"
+                  href="https://github.com/rachitgupt04/auto-vectorization-in-compiler"
                   target="_blank"
                   rel="noopener noreferrer"
                   >GitHub</a
                 >
-                <a href="#" title="Add your deployed project URL">Live Demo</a>
+                <a
+                  href="https://auto-vectorization-in-compiler.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
               </div>
             </article>
           </div>
+        </section>
+
+        <section id="github" class="section fade-in">
+          <p class="section-kicker">// github</p>
+          <h2>GitHub Showcase</h2>
+          <p class="section-subtitle">
+            Public repositories demonstrating consistent activity across AI/ML, Python,
+            and frontend engineering.
+            <a
+              href="https://github.com/rachitgupt04"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-link"
+              >View full profile →</a
+            >
+          </p>
+          <div class="github-grid" id="githubGrid">
+            <article class="github-card">
+              <div class="github-card-head">
+                <h3>HR_Assistant_AI</h3>
+                <span class="github-lang">Jupyter Notebook</span>
+              </div>
+              <p>NLP resume screening and candidate ranking with Scikit-learn.</p>
+              <a
+                href="https://github.com/rachitgupt04/HR_Assistant_AI"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View repo →</a
+              >
+            </article>
+            <article class="github-card">
+              <div class="github-card-head">
+                <h3>smart-os-simulator</h3>
+                <span class="github-lang">TypeScript</span>
+              </div>
+              <p>System telemetry dashboard with React, Node.js, and Recharts.</p>
+              <a
+                href="https://github.com/rachitgupt04/smart-os-simulator"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View repo →</a
+              >
+            </article>
+            <article class="github-card">
+              <div class="github-card-head">
+                <h3>auto-vectorization-in-compiler</h3>
+                <span class="github-lang">TypeScript</span>
+              </div>
+              <p>Compiler sandbox with Monaco Editor and dependency analysis.</p>
+              <a
+                href="https://github.com/rachitgupt04/auto-vectorization-in-compiler"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View repo →</a
+              >
+            </article>
+            <article class="github-card">
+              <div class="github-card-head">
+                <h3>Fit-Student-Ai</h3>
+                <span class="github-lang">TypeScript</span>
+              </div>
+              <p>Full-stack fitness platform designed for student wellness.</p>
+              <a
+                href="https://github.com/rachitgupt04/Fit-Student-Ai"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View repo →</a
+              >
+            </article>
+          </div>
+          <p class="github-pin-note">
+            Recommended pinned repos:
+            <strong>HR_Assistant_AI</strong>,
+            <strong>smart-os-simulator</strong>,
+            <strong>auto-vectorization-in-compiler</strong>
+          </p>
         </section>
 
         <section id="experience" class="section fade-in">
@@ -259,14 +424,23 @@
           <h2>Experience</h2>
           <div class="timeline">
             <article class="timeline-item">
-              <p class="timeline-period">Present</p>
-              <h3>Open to Internship Opportunities</h3>
-              <p>AI/ML Engineering | Software Development</p>
-              <p>
-                Actively seeking internship roles where I can contribute to
-                intelligent software systems, work with strong engineering
-                teams, and grow through hands-on product development.
-              </p>
+              <p class="timeline-period">Jan 2026 – Feb 2026</p>
+              <h3>AI &amp; Machine Learning Intern</h3>
+              <p class="timeline-org">IBM SkillsBuild — Edunet Foundation</p>
+              <ul class="timeline-list">
+                <li>
+                  Worked on data preprocessing, feature engineering, and predictive
+                  modeling using Python across real-world datasets.
+                </li>
+                <li>
+                  Applied machine learning techniques to solve practical analytical
+                  problems and improve model performance.
+                </li>
+                <li>
+                  Collaborated on AI/ML project development, technical documentation,
+                  and team presentations.
+                </li>
+              </ul>
             </article>
           </div>
         </section>
@@ -277,38 +451,43 @@
           <div class="education-grid">
             <article class="education-card">
               <h3>Graphic Era Hill University, Dehradun</h3>
-              <p>B.Tech in Computer Science and Engineering</p>
-              <p class="muted">2023 - 2027</p>
+              <p>B.Tech in Computer Science &amp; Engineering (AI &amp; ML)</p>
+              <p class="muted">2023 – 2027 (Expected)</p>
             </article>
             <article class="education-card">
               <h3>Kendriya Vidyalaya, Roorkee</h3>
-              <p>Class XII (CBSE) - 73%</p>
+              <p>Class XII (CBSE) — 73%</p>
               <p class="muted">2022</p>
             </article>
           </div>
         </section>
 
         <section id="achievements" class="section fade-in">
-          <p class="section-kicker">// achievements</p>
-          <h2>Achievements & Certifications</h2>
+          <p class="section-kicker">// certifications</p>
+          <h2>Certifications</h2>
           <div class="cert-grid">
-                  <article class="cert-card">
-          <h3>Artificial Intelligence Fundamentals</h3>
-          <p>IBM SkillsBuild</p>
-
-          <a href="https://www.credly.com/badges/9be09b51-d6df-4ad5-98ee-9c5cf451007a/public_url" target="_blank">
-            <button class="cert-btn">View Credential</button>
-          </a>
-</article>
             <article class="cert-card">
-              
-                <h3>OCI 2025 Certified AI Foundations Associate</h3>
-                <p>Oracle University</p>
-
-              <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=11442FB19F57CEA267880647A3EA54630597D3322DCB25932A948D8D012AD1D0" target="_blank">
-              <button class="cert-btn">View Credential</button>
-               </a>
-                </article>
+              <h3>OCI 2025 Certified AI Foundations Associate</h3>
+              <p>Oracle University</p>
+              <a
+                href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=11442FB19F57CEA267880647A3EA54630597D3322DCB25932A948D8D012AD1D0"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-btn"
+                >View Credential</a
+              >
+            </article>
+            <article class="cert-card">
+              <h3>IBM SkillsBuild AI &amp; ML Internship Certificate</h3>
+              <p>IBM SkillsBuild — Edunet Foundation</p>
+              <a
+                href="https://www.credly.com/badges/9be09b51-d6df-4ad5-98ee-9c5cf451007a/public_url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-btn"
+                >View Credential</a
+              >
+            </article>
           </div>
         </section>
 
@@ -316,10 +495,12 @@
           <p class="section-kicker">// contact</p>
           <h2>Let&rsquo;s Build Something Meaningful</h2>
           <p class="section-subtitle">
-            Open to internships, collaborations, and impactful software
-            projects. I usually respond quickly.
+            Open to AI/ML engineering, Python development, and frontend internships.
+            I respond quickly to collaboration and project inquiries.
           </p>
-          <p class="contact-email">rachitgupt04@gmail.com</p>
+          <p class="contact-email">
+            <a href="mailto:rachitgupt04@gmail.com">rachitgupt04@gmail.com</a>
+          </p>
           <div class="contact-links">
             <a
               href="https://www.linkedin.com/in/rachit-gupta-15313a315"
@@ -333,12 +514,25 @@
               rel="noopener noreferrer"
               >GitHub</a
             >
+            <a
+              href="https://smart-os-simulator.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Live Demo</a
+            >
           </div>
         </section>
       </main>
 
       <footer class="footer">
-        <p>&copy; 2026 Rachit Gupta. All rights reserved.</p>
+        <p>&copy; 2026 Rachit Gupta. Built with HTML, CSS &amp; JavaScript.</p>
+        <p class="footer-links">
+          <a href="https://github.com/rachitgupt04/portfolio" target="_blank" rel="noopener noreferrer"
+            >Source Code</a
+          >
+          <span aria-hidden="true">·</span>
+          <a href="assignment.html">Assignment</a>
+        </p>
       </footer>
     </div>
     <script src="script.js"></script>

@@ -20,7 +20,8 @@ window.addEventListener("scroll", () => {
 
 if (menuToggle && navLinks) {
   menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("open");
+    const isOpen = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
   });
 }
 
@@ -28,6 +29,9 @@ allNavLinks.forEach((link) => {
   link.addEventListener("click", () => {
     if (navLinks) {
       navLinks.classList.remove("open");
+      if (menuToggle) {
+        menuToggle.setAttribute("aria-expanded", "false");
+      }
     }
   });
 });
@@ -36,6 +40,9 @@ document.addEventListener("click", (event) => {
   const clickedInsideNav = event.target.closest(".top-nav");
   if (!clickedInsideNav && navLinks) {
     navLinks.classList.remove("open");
+    if (menuToggle) {
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
   }
 });
 
@@ -55,14 +62,19 @@ if (shouldReduce) {
 }
 
 if (motionToggle) {
-  motionToggle.textContent = document.body.classList.contains("reduced-motion")
-    ? "Motion: Off"
-    : "Motion: On";
+  const syncMotionToggle = () => {
+    const isReduced = document.body.classList.contains("reduced-motion");
+    motionToggle.textContent = isReduced ? "Motion: Off" : "Motion: On";
+    motionToggle.setAttribute("aria-pressed", isReduced ? "false" : "true");
+  };
+
+  syncMotionToggle();
 
   motionToggle.addEventListener("click", () => {
-    const isReduced = document.body.classList.toggle("reduced-motion");
-    motionToggle.textContent = isReduced ? "Motion: Off" : "Motion: On";
+    document.body.classList.toggle("reduced-motion");
+    const isReduced = document.body.classList.contains("reduced-motion");
     localStorage.setItem("motionMode", isReduced ? "off" : "on");
+    syncMotionToggle();
   });
 }
 
@@ -93,7 +105,11 @@ const activateNavLink = () => {
 
   if (currentPage === "assignment.html") {
     navItems.forEach((item) => {
-      item.classList.toggle("active", item.getAttribute("href") === "assignment.html");
+      const href = item.getAttribute("href") || "";
+      item.classList.toggle(
+        "active",
+        href === "assignment.html" || href.endsWith("assignment.html")
+      );
     });
     return;
   }
